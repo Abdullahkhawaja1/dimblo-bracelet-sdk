@@ -118,7 +118,7 @@ public actor BraceletClient {
     // Some firmware answers only after a hello that carries a name.
     await lock()
     do {
-      try await transport.send(BraceletProtocol.login("dimblo"), on: .long)
+      try await transport.send(BraceletProtocol.login("neron"), on: .long)
       try await transport.send(BraceletProtocol.hello(), on: .long)
     } catch { unlock(); throw error }
     unlock()

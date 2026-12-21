@@ -1,4 +1,4 @@
-package com.dimblo.bracelet
+package com.neron.bracelet
 
 import java.time.LocalDate
 import java.time.LocalDateTime

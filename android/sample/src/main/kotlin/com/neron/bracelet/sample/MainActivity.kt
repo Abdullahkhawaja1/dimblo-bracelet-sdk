@@ -1,4 +1,4 @@
-package com.dimblo.bracelet.sample
+package com.neron.bracelet.sample
 
 import android.app.Activity
 import android.content.pm.PackageManager
@@ -7,11 +7,11 @@ import android.widget.Button
 import android.widget.LinearLayout
 import android.widget.ScrollView
 import android.widget.TextView
-import com.dimblo.bracelet.BraceletCentral
-import com.dimblo.bracelet.BraceletClient
-import com.dimblo.bracelet.BraceletException
-import com.dimblo.bracelet.SimulatedBracelet
-import com.dimblo.bracelet.SyncResult
+import com.neron.bracelet.BraceletCentral
+import com.neron.bracelet.BraceletClient
+import com.neron.bracelet.BraceletException
+import com.neron.bracelet.SimulatedBracelet
+import com.neron.bracelet.SyncResult
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.MainScope
 import kotlinx.coroutines.cancel

@@ -12,7 +12,7 @@ public struct FoundBracelet: Identifiable, Sendable {
 /// Your app needs `NSBluetoothAlwaysUsageDescription` in its Info.plist.
 public final class BraceletCentral: NSObject, @unchecked Sendable {
   // Everything below is used on this queue only.
-  private let queue = DispatchQueue(label: "dimblo.bracelet")
+  private let queue = DispatchQueue(label: "neron.bracelet")
   private var manager: CBCentralManager!
   private var found: [UUID: CBPeripheral] = [:]
   private var search: (prefixes: [String], feed: AsyncThrowingStream<FoundBracelet, Error>.Continuation)?

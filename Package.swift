@@ -2,15 +2,15 @@
 import PackageDescription
 
 let package = Package(
-  name: "DimbloBracelet",
+  name: "NeronBracelet",
   platforms: [.iOS(.v15), .macOS(.v12)],
   products: [
-    .library(name: "DimbloBracelet", targets: ["DimbloBracelet"]),
-    .library(name: "DimbloBraceletDemo", targets: ["DimbloBraceletDemo"]),
+    .library(name: "NeronBracelet", targets: ["NeronBracelet"]),
+    .library(name: "NeronBraceletDemo", targets: ["NeronBraceletDemo"]),
   ],
   targets: [
-    .target(name: "DimbloBracelet"),
-    .target(name: "DimbloBraceletDemo", dependencies: ["DimbloBracelet"]),
-    .testTarget(name: "DimbloBraceletTests", dependencies: ["DimbloBracelet"]),
+    .target(name: "NeronBracelet"),
+    .target(name: "NeronBraceletDemo", dependencies: ["NeronBracelet"]),
+    .testTarget(name: "NeronBraceletTests", dependencies: ["NeronBracelet"]),
   ]
 )

@@ -10,7 +10,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: swift test
-      - run: xcodebuild build -scheme DimbloBraceletDemo -destination 'generic/platform=iOS' CODE_SIGNING_ALLOWED=NO | tail -20
+      - run: xcodebuild build -scheme NeronBraceletDemo -destination 'generic/platform=iOS' CODE_SIGNING_ALLOWED=NO | tail -20
         shell: bash -eo pipefail {0}
   android:
     runs-on: ubuntu-latest

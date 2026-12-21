@@ -1,7 +1,7 @@
-package com.dimblo.bracelet
+package com.neron.bracelet
 
-import com.dimblo.bracelet.BraceletException.Reason
-import com.dimblo.bracelet.BraceletProtocol as P
+import com.neron.bracelet.BraceletException.Reason
+import com.neron.bracelet.BraceletProtocol as P
 import java.time.Clock
 import java.time.LocalDateTime
 import kotlinx.coroutines.NonCancellable
@@ -97,7 +97,7 @@ class BraceletClient(
     askLong(P.askSleep())?.let { return it }
     // Some firmware answers only after a hello that carries a name.
     line.withLock {
-      transport.send(P.login("dimblo"), BraceletChannel.LONG)
+      transport.send(P.login("neron"), BraceletChannel.LONG)
       transport.send(P.hello(), BraceletChannel.LONG)
     }
     return askLong(P.askSleep())

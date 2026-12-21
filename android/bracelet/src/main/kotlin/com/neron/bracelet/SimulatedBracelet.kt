@@ -1,6 +1,6 @@
-package com.dimblo.bracelet
+package com.neron.bracelet
 
-import com.dimblo.bracelet.BraceletProtocol as P
+import com.neron.bracelet.BraceletProtocol as P
 import java.time.Clock
 import java.time.LocalDate
 import java.util.concurrent.CopyOnWriteArrayList

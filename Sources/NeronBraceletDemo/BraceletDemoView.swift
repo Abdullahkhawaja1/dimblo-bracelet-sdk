@@ -1,4 +1,4 @@
-import DimbloBracelet
+import NeronBracelet
 import SwiftUI
 
 /// A small screen to start from: find the bracelet, connect, read the last week.

@@ -1,6 +1,6 @@
 # How the bracelet talks
 
-Learned from colmi_r02_client (MIT) and public notes about bands of this type. Not yet checked on a real Dimblo bracelet.
+Learned from colmi_r02_client (MIT) and public notes about bands of this type. Not yet checked on a real Neron bracelet.
 
 The band keeps the wearer's local clock time and knows no time zone.
 

@@ -1,4 +1,4 @@
-package com.dimblo.bracelet
+package com.neron.bracelet
 
 data class Battery(val level: Int, val charging: Boolean)
 

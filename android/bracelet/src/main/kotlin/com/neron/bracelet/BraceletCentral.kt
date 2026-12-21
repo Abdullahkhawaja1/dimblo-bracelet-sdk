@@ -1,4 +1,4 @@
-package com.dimblo.bracelet
+package com.neron.bracelet
 
 import android.Manifest
 import android.annotation.SuppressLint
@@ -17,7 +17,7 @@ import android.bluetooth.le.ScanSettings
 import android.content.Context
 import android.content.pm.PackageManager
 import android.os.Build
-import com.dimblo.bracelet.BraceletException.Reason
+import com.neron.bracelet.BraceletException.Reason
 import java.util.UUID
 import kotlinx.coroutines.CompletableDeferred
 import kotlinx.coroutines.channels.Channel

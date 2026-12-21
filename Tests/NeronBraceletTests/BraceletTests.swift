@@ -1,5 +1,5 @@
 import XCTest
-@testable import DimbloBracelet
+@testable import NeronBracelet
 
 private func hex(_ s: String) -> [UInt8] { s.split(separator: " ").map { UInt8($0, radix: 16)! } }
 private let berlin: Calendar = { var c = Calendar(identifier: .gregorian); c.timeZone = TimeZone(identifier: "Europe/Berlin")!; return c }()

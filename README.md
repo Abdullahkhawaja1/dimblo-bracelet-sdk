@@ -1,8 +1,8 @@
-# Dimblo Bracelet SDK
+# Neron Bracelet SDK
 
-Build your own iPhone or Android app for your Dimblo bracelet. No account, no server, no Dimblo app needed. Your app talks to the bracelet directly over Bluetooth.
+Build your own iPhone or Android app for your Neron bracelet. No account, no server, no Neron app needed. Your app talks to the bracelet directly over Bluetooth.
 
-> **Version 0.1, early.** The code is tested with recorded packets and a simulated bracelet, but **not yet on a real Dimblo bracelet**. Something may need fixing once it is. Please [open an issue](../../issues) if it does not work with yours.
+> **Version 0.1, early.** The code is tested with recorded packets and a simulated bracelet, but **not yet on a real Neron bracelet**. Something may need fixing once it is. Please [open an issue](../../issues) if it does not work with yours.
 
 ## What you can read
 
@@ -24,13 +24,13 @@ Both versions include a simulated bracelet, so you can build your app before you
 In Xcode: **File > Add Package Dependencies**, then paste
 
 ```
-https://github.com/Abdullahkhawaja1/dimblo-bracelet-sdk
+https://github.com/Abdullahkhawaja1/Neron-bracelet-sdk
 ```
 
 Add `NSBluetoothAlwaysUsageDescription` to your Info settings with a sentence saying why you need Bluetooth.
 
 ```swift
-import DimbloBracelet
+import NeronBracelet
 
 let central = BraceletCentral()            // keep this as long as you need the connection
 for try await found in central.scan() {
@@ -43,17 +43,17 @@ for try await found in central.scan() {
 
 No bracelet yet: `let bracelet = BraceletClient(SimulatedBracelet())`.
 
-For a ready-made screen, add the `DimbloBraceletDemo` product too and show `BraceletDemoView()`. Bluetooth needs a real iPhone; the simulated bracelet also works in the Simulator.
+For a ready-made screen, add the `NeronBraceletDemo` product too and show `BraceletDemoView()`. Bluetooth needs a real iPhone; the simulated bracelet also works in the Simulator.
 
 ## Android (8.0 or newer)
 
 The quickest start: download this repository, open the `android` folder in Android Studio and run `sample`.
 
-For your own app, download `dimblo-bracelet.aar` from [Releases](../../releases), put it in `app/libs` and add:
+For your own app, download `neron-bracelet.aar` from [Releases](../../releases), put it in `app/libs` and add:
 
 ```kotlin
 dependencies {
-  implementation(files("libs/dimblo-bracelet.aar"))
+  implementation(files("libs/neron-bracelet.aar"))
   implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.9.0")
 }
 ```
